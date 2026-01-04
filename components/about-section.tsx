@@ -3,13 +3,13 @@ import { Code2, Database, Figma, Globe, Layers, Smartphone } from "lucide-react"
 const skills = [
   {
     icon: Code2,
-    title: "Frontend Development",
-    description: "React, Next.js, TypeScript, Tailwind CSS",
+    title: "Frontend",
+    description: "React, Next.js, TypeScript",
   },
   {
     icon: Database,
-    title: "Backend Development",
-    description: "Node.js, APIs REST, Bases de dados",
+    title: "Backend",
+    description: "Node.js, APIs REST, Bases de dados"
   },
   {
     icon: Figma,
@@ -19,12 +19,13 @@ const skills = [
   {
     icon: Smartphone,
     title: "Responsivo",
-    description: "Mobile-first, Cross-browser",
+    description: "Design adaptável a todos os dispositivos",
+
   },
   {
     icon: Globe,
     title: "SEO & Performance",
-    description: "Otimização, Core Web Vitals",
+    description: "Otimização, Core Web Vitals"
   },
   {
     icon: Layers,
@@ -45,13 +46,13 @@ export function AboutSection() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                O meu nome é Alin e sou um desenvolvedor web com vasto conhecimento em programação, desenvolvimento de
-                sites, webdesign e construção de backend e frontend. A minha missão é transformar a presença digital de
-                empresas através de websites que realmente funcionam.
+                O meu nome é Alin e tenho conhecimento em programação, em desenvolvimento de
+                sites e em webdesign.
               </p>
               <p>
-                Procuro ajudar empresas a aumentarem sua visibilidade online, a terem mais clientes e a aumentar os seus
-                rendimentos através de websites profissionais já otimizados.
+                Reconheço o papel que um website pode ter no aumento da
+                credibilidade e da reputação de uma empresa. Por isso, o meu objetivo é ajudar empresas a terem mais clientes e a aumentarem os seus
+                rendimentos através da criação de websites.
               </p>
             </div>
           </div>

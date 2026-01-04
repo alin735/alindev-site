@@ -47,21 +47,21 @@ export function HeroSection() {
                   <Code className="w-6 h-6 text-primary" />
                   <div>
                     <p className="font-semibold text-card-foreground">Código Limpo</p>
-                    <p className="text-sm text-muted-foreground">Performance otimizada</p>
+                    <p className="text-sm text-muted-foreground">Melhor desempenho</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 p-4 bg-muted rounded-lg">
                   <Palette className="w-6 h-6 text-primary" />
                   <div>
                     <p className="font-semibold text-card-foreground">Design Moderno</p>
-                    <p className="text-sm text-muted-foreground">UI/UX profissional</p>
+                    <p className="text-sm text-muted-foreground">Experiência de utilizador premium</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 p-4 bg-muted rounded-lg">
                   <Zap className="w-6 h-6 text-primary" />
                   <div>
                     <p className="font-semibold text-card-foreground">Alta Conversão</p>
-                    <p className="text-sm text-muted-foreground">Resultados comprovados</p>
+                    <p className="text-sm text-muted-foreground">Otimizado para atrair clientes</p>
                   </div>
                 </div>
               </div>

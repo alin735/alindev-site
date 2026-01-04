@@ -15,7 +15,7 @@ export function Footer() {
 
           <div className="flex items-center gap-6">
             <Link
-              href="mailto:contacto@alindev.com"
+              href="mailto:alindev27@gmail.com"
               className="text-secondary-foreground/70 hover:text-primary transition-colors"
               aria-label="Email"
             >

@@ -4,7 +4,7 @@ const benefits = [
   {
     icon: TrendingUp,
     title: "Aumento de Conversões",
-    description: "Websites desenhados estrategicamente para converter visitantes em clientes pagantes.",
+    description: "Websites desenhados estrategicamente para converter visitantes em clientes.",
   },
   {
     icon: Users,
@@ -29,7 +29,7 @@ const benefits = [
   {
     icon: CheckCircle2,
     title: "Resultados Garantidos",
-    description: "Compromisso total com a sua satisfação e o sucesso do seu projeto digital.",
+    description: "Compromisso total com a sua satisfação e o sucesso da sua empresa.",
   },
 ]
 
